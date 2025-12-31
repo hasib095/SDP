@@ -1,0 +1,87 @@
+hr.n1 {
+border: 1px dotted;
+}
+
+.txt1{
+    margin-bottom: 15px !important;
+}
+.txt2{
+    font-size: 16px  !important;
+}
+.progress-circle {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    position: relative;
+    background: conic-gradient(var(--clr) calc(var(--val) * 1%), #e5e5e5 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.progress-circle::before {
+    content: "";
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    background: #fff;
+    border-radius: 50%;
+}
+
+.progress-circle .number {
+    position: absolute;
+    font-size: 28px;
+    font-weight: 700;
+}
+.program-card {
+  border-radius: 15px;
+  overflow: hidden;
+  min-height: 260px;
+}
+
+.program-card img {
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.w-fit {
+  width: fit-content;
+}
+.product-card {
+  border-radius: 15px;
+  border: 1px solid #eee;
+}
+
+.product-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #f5f5f5;
+}
+.info-box {
+  min-height: 130px;
+}
+
+.bg-light-green {
+  background-color: #f4fbea;
+}
+
+.bg-light-yellow {
+  background-color: #fff9ec;
+}
+
+.bg-light-blue {
+  background-color: #f1f7ff;
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+button {
+  border-radius: 12px;
+}
+
